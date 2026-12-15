@@ -1,1 +1,1 @@
-﻿Gordon Campbell , USD MS Cybersecurity Engineering
+Gordon Campbell - USD MS Cybersecurity Engineering
